@@ -17,3 +17,4 @@ do {
   k--; 
 } while (k >= 1);
 
+// estudando laços 
